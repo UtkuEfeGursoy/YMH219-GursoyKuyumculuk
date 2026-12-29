@@ -24,4 +24,8 @@ app_errors.log
 publish*/
 setup/payload/
 setup/*.exe
+setup/*.dll
+setup/*.runtimeconfig.json
+setup/*.deps.json
+setup/*.pdb
 docs/capture_result.txt
