@@ -29,3 +29,5 @@ setup/*.runtimeconfig.json
 setup/*.deps.json
 setup/*.pdb
 docs/capture_result.txt
+~$*
+Teslim_Paketi/

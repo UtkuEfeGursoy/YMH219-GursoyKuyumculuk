@@ -86,11 +86,15 @@ dotnet run --project src/KuyumcuAI.Desktop/KuyumcuAI.Desktop.csproj
 dotnet test tests/KuyumcuAI.Tests/KuyumcuAI.Tests.csproj
 ```
 
-### Kurulum Paketi (`.exe`) Oluşturma
+### Kurulum Paketi (`.exe`) İndirme ve Oluşturma
+Hazır kurulum dosyasını (`GursoyKuyumculuk_Setup.exe` / `GursoyKuyumculuk_Setup_v1.0.0.zip`) doğrudan **GitHub Releases (`v1.0.0`)** sayfasından indirebilirsiniz:  
+**https://github.com/UtkuEfeGursoy/YMH219-GursoyKuyumculuk/releases/tag/v1.0.0**
+
+Kaynak koddan yayın paketi oluşturmak için:
 ```powershell
 dotnet publish src/KuyumcuAI.Desktop/KuyumcuAI.Desktop.csproj -c Release -r win-x64 --self-contained false -o setup/payload
 ```
-Hazır kurulum dosyası: `setup/GursoyKuyumculuk_Setup.exe` (ve `setup/GursoyKuyumculuk.iss` Inno Setup betiği).
+Sunum akışı, NuGet paket listesi ve hocanın sorabileceği 20 soru-cevap: **[docs/Sunum_ve_Hoca_Soru_Cevap_Rehberi.pdf](docs/Sunum_ve_Hoca_Soru_Cevap_Rehberi.pdf)**
 
 > **Demo Giriş PIN'leri (Yalnızca Debug derlemesinde hızlı giriş butonlarıyla görünür):**  
 > Yönetici: `1234` · Kasiyer: `0000`
@@ -108,14 +112,13 @@ AiDestekliKuyumculukSistemi/
 │   └── KuyumcuAI.Tests/          # xUnit birim testleri (91 test)
 ├── docs/
 │   ├── YMH219_NTP_Proje_Raporu_Gursoy_Kuyumculuk.docx
+│   ├── Sunum_ve_Hoca_Soru_Cevap_Rehberi.pdf
 │   ├── diagrams/                 # Gantt, 5 UML diyagramı ve ER şeması (PNG)
 │   ├── screenshots/              # Tüm ekranların gerçek görüntüleri (PNG)
 │   └── ornek_raporlar/           # Üretilmiş 5 örnek PDF rapor çıktısı
 ├── setup/
-│   ├── GursoyKuyumculuk.iss      # Inno Setup betiği
-│   └── GursoyKuyumculuk_Setup.exe
-├── README.md
-└── SUNUM_REHBERI.md
+│   └── GursoyKuyumculuk.iss      # Inno Setup betiği (hazır .exe → GitHub Releases v1.0.0)
+└── README.md
 ```
 
 ---
