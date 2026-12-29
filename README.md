@@ -7,6 +7,23 @@
 
 ---
 
+## Ekran Görüntüleri ve Mimari
+
+### Altın Satış & Hurda Takas (POS)
+![Altın Satış ve Hurda Takas POS Ekranı](docs/screenshots/01_altin_satis_pos.png)
+
+### Yönetim Özeti (Dashboard) & Müşteri Vitrin Ekranı
+| Yönetim Özeti & Has Altın Riski | İkinci Ekran Müşteri Vitrini |
+| :---: | :---: |
+| ![Yönetim Özeti Dashboard](docs/screenshots/02_yonetim_ozeti_dashboard.png) | ![Müşteri Vitrin Ekranı](docs/screenshots/08_musteri_vitrin_ekrani.png) |
+
+### UML Sınıf Diyagramı & Veritabanı ER Şeması
+| UML Sınıf ve OOP Mimarisi | SQLite ER Diyagramı (11 Tablo) |
+| :---: | :---: |
+| ![UML Sınıf Diyagramı](docs/diagrams/03_uml_class.png) | ![Veritabanı ER Diyagramı](docs/diagrams/07_er_diyagrami.png) |
+
+---
+
 ## Öne Çıkan Özellikler
 
 - **Hızlı Altın Satış & Hurda Takas (POS):** Barkod okutma, animasyonlu C# GDI+ altın vitrini (`GoldShowcaseControl`), otomatik `Has / Milyem / İşçilik / Fire` hesabı, çoklu isimli kalıcı bekletilen sepetler (`held_carts.json`), `Nakit + POS + Havale/EFT + Cari` kuruşlu (`N2`, `AwayFromZero`) parçalı ödeme ve `F9/F10/F12` kısayolları.
